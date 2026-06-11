@@ -26,6 +26,11 @@ addButton.addEventListener('click', () => {
 
     const li = document.createElement('li')
     li.textContent = task
+
+    li.addEventListener('click', (e) => {
+        li.classList.toggle('completed')
+    })
+
     taskList.appendChild(li)
     taskInput.value = ''
     taskInput.focus()
